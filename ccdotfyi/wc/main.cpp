@@ -16,3 +16,20 @@
      step 3 -w find single white spaces between words + 1 using regex.
      step 4 -m find bytes and divide by locale bit count
  */
+#include <iostream>
+#include <fstream>
+#include<string>
+
+int main()
+  {
+    std::ifstream file{"test.txt"};
+    if (!file)
+      {
+        std::cerr<<"no test.txt\n";
+        return 1;
+      }
+    std::string strinput{};
+    while (file >> strinput)
+      std::cout << strinput <<"\n";
+          return 0;
+  }
