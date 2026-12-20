@@ -1,34 +1,3 @@
-#include <bitset>
-#include <filesystem>
-#include <fstream>
-#include <iomanip>
-#include <regex>
-#include <sstream>
-#include <iostream>
-#include <string_view>
-
-
-int main(int argc, char** argv)
-{
-
-  if (argc<2){
-    std::cerr<< "usage blah\n";
-
-
-
-  std::ifstream file("test.txt");
-  if (!file){
-    std::cerr<<" error";
-    return 1;
-  }
-
-  std::bitset<8> bits;
-  file>>bits;
-  std::cout << bits.size()<<"\n";
-
-    return 1;
-  }
-
 /*if (std::string_view(argv[1])=="-foo"){
   std::cout<<"Hello, bkk!\n";
     return 0;}
@@ -38,7 +7,7 @@ int main(int argc, char** argv)
 
 */
 
-}
+
 
 
 
